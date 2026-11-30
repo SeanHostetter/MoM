@@ -8,12 +8,12 @@ A small 3D electrostatic solver that computes the surface charge induced on an u
 
 ## Structure
 
-- `main.py` — CLI entry point
-- `emsolver/physics.py` — source potential and total field evaluation
-- `emsolver/mom.py` — MoM matrix assembly and solve
-- `emsolver/render.py` — PyVista visualization
-- `assets/meshes/` — example conductor meshes (`icosphere_medium.stl`, `munky.stl`, `strange_geo.stl`)
-- `docs/` — derivation of the method (`mom_explanation.md`) and a write-up PDF
+- `main.py` - CLI entry point
+- `emsolver/physics.py` - source potential and total field evaluation
+- `emsolver/mom.py` - MoM matrix assembly and solve
+- `emsolver/render.py` - PyVista visualization
+- `assets/meshes/` - example conductor meshes (`icosphere_medium.stl`, `munky.stl`, `strange_geo.stl`)
+- `docs/` - derivation of the method (`mom_explanation.md`) and a write-up PDF
 
 ## Setup
 
@@ -36,4 +36,4 @@ The system matrix is dense (N x N for N triangles), so memory grows quickly: `st
 
 ## Notes
 
-See [docs/mom_explanation.md](docs/mom_explanation.md) for the full derivation.
+See [docs/MoM_Presentation.pdf](docs/MoM_Presentation.pdf) for the full derivation.
