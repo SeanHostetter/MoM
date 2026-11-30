@@ -36,4 +36,4 @@ The system matrix is dense (N x N for N triangles), so memory grows quickly: `st
 
 ## Notes
 
-See [docs/MoM_Presentation.pdf](docs/MoM_Presentation.pdf) for the full derivation.
+See [docs/MoM_Presentation.pdf](docs/MoM_Presentation.pdf) for deeper derivation and visual explanation.
